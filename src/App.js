@@ -1,25 +1,28 @@
-import logo from './logo.svg';
+//import logo from './logo.svg';
 import './App.css';
+//import FunctionComp from './components/FunctionComp';
+import Fc from './components/FunctionComp'
+import { ClassComp , ClassComp1 } from './components/ClassComp';
+import Click from './components/Click';
+import { Counter } from './components/Counter';
+import ParentComp from './components/ParentComp'
+import NwwComp from './components/NwwComp';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <div>
+    {/* <h1>Hello</h1>
+    <Fc></Fc> */}
+   
+    {/* <ClassComp></ClassComp>
+    <ClassComp1></ClassComp1>
+    <Click></Click>
+    <Counter></Counter>
+    <ParentComp></ParentComp> */}
+    <NwwComp></NwwComp>
+    </div>  
+  )
 }
 
 export default App;
